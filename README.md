@@ -1,4 +1,12 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" />
+</p>
+
 # Hi, I'm Ruchika! 👋
+
+### Healthcare Data Analytics | Life Sciences
+
+I'm an MSc Biochemistry graduate interested in using data analytics to explore healthcare challenges and generate meaningful insights.
 
 ### Healthcare Data Analytics | Life Sciences
 
@@ -47,4 +55,3 @@ I'm an MSc Biochemistry graduate interested in using data analytics to explore h
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ruchikaajay5-dotcom)
 
 [![Portfolio](https://img.shields.io/badge/Personal_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-ruchikaajay.vercel.app/)
-
