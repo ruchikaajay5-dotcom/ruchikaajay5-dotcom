@@ -8,10 +8,6 @@
 
 I'm an MSc Biochemistry graduate interested in using data analytics to explore healthcare challenges and generate meaningful insights.
 
-### Healthcare Data Analytics | Life Sciences
-
-I'm an MSc Biochemistry graduate interested in using data analytics to explore healthcare challenges and generate meaningful insights.
-
 ### 👩‍💻 About Me
 
 - 🔬 Background in Biochemistry with an interest in healthcare and life sciences analytics.
