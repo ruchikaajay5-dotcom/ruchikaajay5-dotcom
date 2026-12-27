@@ -28,12 +28,21 @@ I'm an MSc Biochemistry graduate interested in using data analytics to explore h
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
+**Bioinformatics & Computational Biology**
+
+![Bioconductor](https://img.shields.io/badge/Bioconductor-3792AD?style=for-the-badge&logo=bioconductor&logoColor=white)
+![RNA-seq](https://img.shields.io/badge/RNA--seq-6A5ACD?style=for-the-badge)
+![FastQC](https://img.shields.io/badge/FastQC-2E8B57?style=for-the-badge)
+![fastp](https://img.shields.io/badge/fastp-4682B4?style=for-the-badge)
+![HISAT2](https://img.shields.io/badge/HISAT2-5B6C8F?style=for-the-badge)
+![SAMtools](https://img.shields.io/badge/SAMtools-7952B3?style=for-the-badge)
+
 **Tools & Platforms**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
 ### 📊 Featured Projects
 
 - 🏥 **[Healthcare Appointment Attendance Analysis](https://github.com/ruchikaajay5-dotcom/healthcare-appointment-attendance-analysis)** – Analyzing appointment attendance patterns and factors associated with patient no-shows using PostgreSQL and Power BI.
