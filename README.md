@@ -1,62 +1,146 @@
+<h1 align="center">Hi, I'm Ruchika 👋</h1>
+
+<h3 align="center">Healthcare Data Analytics · Life Sciences · Bioinformatics</h3>
+
+<p align="center">Turning complex data into meaningful insights.</p>
+
 <p align="center">
-  <img src="./github-banner.png" width="100%" />
+  <a href="https://www.linkedin.com/in/ruchika-ajay-284416191/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://portfolio-ruchikaajay.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-8064D9?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/ruchikaajay5-dotcom">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" />
+  </a>
 </p>
 
-# Hi, I'm Ruchika! 👋
+---
 
-### Healthcare Data Analytics | Life Sciences
+<h2>
+  <span style="color:#8B70D6;">✦</span> About Me
+</h2>
 
-I'm an MSc Biochemistry graduate interested in using data analytics to explore healthcare challenges and generate meaningful insights.
+I'm an **MSc Biochemistry graduate** interested in the intersection of healthcare, life sciences and data analytics.
 
-### 👩‍💻 About Me
+I enjoy exploring datasets, identifying patterns and translating analytical findings into meaningful insights.
 
-- 🔬 Background in Biochemistry with an interest in healthcare and life sciences analytics.
-- 📊 Building data-driven projects focused on healthcare outcomes and business insights.
-- 💻 Working with SQL, R and Power BI to clean, analyze and visualize data.
-- 🧬 Exploring bioinformatics through RNA-seq analysis and computational biology.
-- 🌱 Continuously learning and strengthening my analytical and technical skills.
+- 🧬 Academic background in Biochemistry and life sciences.
+- 🏥 Interested in healthcare analytics and patient outcome research.
+- 📊 Building analytical projects using SQL, R and Power BI.
+- 🧪 Exploring computational biology through RNA-seq analysis.
+- 🌱 Continuously developing my analytical and technical skills.
 
-### 🛠️ Tech Stack
+---
 
-**Languages & Databases**
+<h2>
+  <span style="color:#8B70D6;">✦</span> Tech stack and Tools
+</h2>
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+**01 / Data Analysis & Databases**
 
-**Data Visualization**
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
+</p>
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+**02 / Data Visualization**
 
-**Bioinformatics & Computational Biology**
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
-![Bioconductor](https://img.shields.io/badge/Bioconductor-3792AD?style=for-the-badge&logo=bioconductor&logoColor=white)
-![RNA-seq](https://img.shields.io/badge/RNA--seq-6A5ACD?style=for-the-badge)
-![FastQC](https://img.shields.io/badge/FastQC-2E8B57?style=for-the-badge)
-![fastp](https://img.shields.io/badge/fastp-4682B4?style=for-the-badge)
-![HISAT2](https://img.shields.io/badge/HISAT2-5B6C8F?style=for-the-badge)
-![SAMtools](https://img.shields.io/badge/SAMtools-7952B3?style=for-the-badge)
+**03 / Bioinformatics & Computational Biology**
 
-**Tools & Platforms**
+<p>
+  <img src="https://img.shields.io/badge/Bioconductor-3792AD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RNA--seq-6A5ACD?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FastQC-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/fastp-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HISAT2-5B6C8F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SAMtools-7952B3?style=for-the-badge" />
+</p>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-### 📊 Featured Projects
+**04 / Tools & Development**
 
-- 🏥 **[Healthcare Appointment Attendance Analysis](https://github.com/ruchikaajay5-dotcom/healthcare-appointment-attendance-analysis)** – Analyzing appointment attendance patterns and factors associated with patient no-shows using PostgreSQL and Power BI.
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
-- 🩺 **[Patient Readmission Analysis](https://github.com/ruchikaajay5-dotcom/Patient_Readmission_Analysis)** – Exploring 30-day hospital readmission patterns using SQL, R and Power BI.
+---
 
-- 🧬 **[RNA-seq Analysis](https://github.com/ruchikaajay5-dotcom/CCCP-Bulk-RNAseq-Analysis)** – End-to-end bulk RNA-seq analysis using R and Linux.
+<h2>
+  <span style="color:#8B70D6;">✦</span> Featured Projects
+</h2>
 
-- 📈 **[Customer Churn Analysis](https://github.com/ruchikaajay5-dotcom/Databel_Customer-Churn-Analysis)** – Exploring customer churn patterns through an interactive Power BI dashboard.
+**🏥 Healthcare Appointment Attendance Analysis**
 
-### 🌐 Connect With Me
+[PostgreSQL · Power BI](https://github.com/ruchikaajay5-dotcom/healthcare-appointment-attendance-analysis)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruchika-ajay-284416191/)
+Analyzed appointment attendance patterns and factors associated with missed medical appointments.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ruchikaajay5-dotcom)
+<p>
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-D9A900?style=flat-square&logo=powerbi&logoColor=white" />
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Personal_Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-ruchikaajay.vercel.app/)
+**🩺 Patient Readmission Analysis**
+
+[SQL · R · Power BI](https://github.com/ruchikaajay5-dotcom/Patient_Readmission_Analysis)
+
+Explored 30-day hospital readmission patterns and patient and encounter characteristics.
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/R-8B70D6?style=flat-square&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-D9A900?style=flat-square&logo=powerbi&logoColor=white" />
+</p>
+
+**🧬 Bulk RNA-seq Analysis**
+
+[R · Linux · Bioinformatics](https://github.com/ruchikaajay5-dotcom/CCCP-Bulk-RNAseq-Analysis)
+
+Performed an end-to-end bulk RNA-seq workflow, from quality control and preprocessing to downstream analysis and biological interpretation.
+
+<p>
+  <img src="https://img.shields.io/badge/RNA--seq-8B70D6?style=flat-square" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-526477?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastQC-36A6A0?style=flat-square" />
+  <img src="https://img.shields.io/badge/fastp-D18A68?style=flat-square" />
+  <img src="https://img.shields.io/badge/HISAT2-667DA8?style=flat-square" />
+  <img src="https://img.shields.io/badge/SAMtools-9475B8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Bioconductor-3792AD?style=flat-square" />
+</p>
+
+**📈 Customer Churn Analysis**
+
+[Power BI](https://github.com/ruchikaajay5-dotcom/Databel_Customer-Churn-Analysis)
+
+Built an interactive dashboard to explore customer churn patterns and retention insights.
+
+<p> 
+ <img src="https://img.shields.io/badge/Power_BI-D9A900?style=flat-square&logo=powerbi&logoColor=white" />
+</p>
+
+---
+
+<h2>
+  <span style="color:#8B70D6;">✦</span> Let's Connect!
+</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ruchika-ajay-284416191/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://portfolio-ruchikaajay.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-8064D9?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+<p align="center"><i>Curious mind. Analytical thinking. Meaningful insights.</i></p>
